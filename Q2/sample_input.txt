@@ -1,0 +1,10 @@
+patientId=P-1925-001
+age=65
+appointmentDateTime=2026-12-28T10:30
+tokenNumber=101
+feeInPaise=50000
+paymentStatus=PAID
+doctors=Dr. Ananya (General)|Dr. Karthik (Cardiology)|Dr. Meera (Pediatrics)
+slots_doc0=09:00,09:30,10:00,10:30
+slots_doc1=10:00,11:00
+slots_doc2=09:15,09:45,10:15
