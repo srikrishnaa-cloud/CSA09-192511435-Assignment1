@@ -1,0 +1,9 @@
+TestID,Category,Input,ExpectedResult
+TC01,Normal,WalkIn(P01 Arun 28),Token #1 Priority 4 Fee Rs.500.00
+TC02,Boundary,Appointment(P02 Lakshmi 65 10:00),Token #2 Priority 2 (Senior) Fee Rs.400.00
+TC03,Normal,Emergency(P03 Vikram 40),Token #3 Priority 1 (Served First) Fee Rs.500.00
+TC04,Extension,TeleConsult(P04 Divya 32 10:30 Subsidised 50%),Token #4 Priority 3 Fee Rs.250.00
+TC05,Invalid,Appointment(P05 ConflictUser 30 10:00),Throws IllegalStateException (Slot conflict)
+TC06,Boundary/Invalid,WalkIn(P06 InvalidAge 150),Throws IllegalArgumentException (Invalid age)
+TC07,Boundary,WalkIn(P07 Baby 0),Accepted (age 0 is valid lower bound)
+TC08,Invalid,WalkIn("" BlankId 25),Throws IllegalArgumentException (Blank ID)
